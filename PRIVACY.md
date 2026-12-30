@@ -19,7 +19,7 @@ WeDe — личный некоммерческий мессенджер для A
 
 ## Файлы
 
-Фото, голосовые, видео и другие файлы до доставки лежат на Google Диске, подключённом к серверу WeDe. Телефон шифрует их перед отправкой, поэтому Google видит только набор байтов. После доставки файл с Диска удаляется.
+Фото, голосовые, видео и другие файлы до доставки лежат на Google Диске, подключённом к серверу WeDe. Телефон шифрует их перед отправкой, поэтому Google видит только набор байтов. После доставки файл остаётся на Диске зашифрованным, пока отправитель не удалит аккаунт. Ключ от него есть только на телефонах участников чата.
 
 Если Диск недоступен, файл до доставки лежит на самом сервере WeDe, уже без этого шифрования.
 
@@ -42,7 +42,7 @@ WeDe — личный некоммерческий мессенджер для A
 
 ## Google Диск
 
-WeDe не просит пользователей входить в аккаунт Google и не получает доступа к их данным в Google. В Google входит только разработчик, чтобы подключить Диски к серверу. Google Drive API (доступ `drive.file`) используется только для временного хранения зашифрованных файлов и проверки свободного места.
+WeDe не просит пользователей входить в аккаунт Google и не получает доступа к их данным в Google. В Google входит только разработчик, чтобы подключить Диски к серверу. Google Drive API (доступ `drive.file`) используется только для хранения зашифрованных файлов и проверки свободного места.
 
 *WeDe never asks its users to sign in with Google and does not access their Google data. Google sign-in is used only by the developer to connect Google Drive accounts to the WeDe server. The Google Drive API (scope `drive.file`) is used only to keep encrypted message attachments until they are delivered and to check the free space. WeDe's use and transfer of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.*
 
